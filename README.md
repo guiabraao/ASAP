@@ -1,3 +1,32 @@
+# ASAP Contábil
+
+Redesign de um site contábil para explicar a oferta e facilitar o primeiro contato.
+
+[Ver demonstração](https://asap-delta.vercel.app)
+
+## Design e implementação
+
+Os serviços foram organizados em blocos com linguagem direta. A abertura em movimento dá ritmo ao site, enquanto as seções de serviço e contato sustentam o percurso.
+
+Minha atuação neste projeto envolve web design e desenvolvimento frontend.
+
+## Tecnologias
+
+React, Vite e GSAP.
+
+## Rodar localmente
+
+Na raiz do repositório, use a versão de Node.js compatível com o projeto e rode:
+
+```sh
+npm ci
+npm run dev
+```
+
+---
+
+## Notas técnicas do repositório
+
 # ASAP Assessoria Contábil
 
 Redesign da aplicação React 19 + Vite existente. Referência principal corrigida: https://sincro.es/en/ (página inicial).
