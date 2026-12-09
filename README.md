@@ -8,6 +8,11 @@ Redesign de um site contábil para explicar a oferta e facilitar o primeiro cont
 
 Os serviços foram organizados em blocos com linguagem direta. A abertura em movimento dá ritmo ao site, enquanto as seções de serviço e contato sustentam o percurso.
 
+
+![Captura do projeto ASAP Contábil](./01-abertura-tipografica.webp)
+
+[Ver vídeo de apresentação](./asap-demo.mp4)
+
 Minha atuação neste projeto envolve web design e desenvolvimento frontend.
 
 ## Tecnologias
